@@ -1,0 +1,95 @@
+-------------------------------------------------------------------------------
+Test set: MessageTest
+-------------------------------------------------------------------------------
+Tests run: 13, Failures: 0, Errors: 13, Skipped: 0, Time elapsed: 0.343 s <<< FAILURE! -- in MessageTest
+MessageTest.testReturnTotalMessages -- Time elapsed: 0.153 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.returnTotalMessages()" because "instance" is null
+	at MessageTest.testReturnTotalMessages(MessageTest.java:120)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testStoreMessage -- Time elapsed: 0.015 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.storeMessage()" because "instance" is null
+	at MessageTest.testStoreMessage(MessageTest.java:131)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testCheckMessageID -- Time elapsed: 0.012 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.checkMessageID()" because "instance" is null
+	at MessageTest.testCheckMessageID(MessageTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testCheckRecipientCell -- Time elapsed: 0.011 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.checkRecipientCell()" because "instance" is null
+	at MessageTest.testCheckRecipientCell(MessageTest.java:59)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testGetMessageID -- Time elapsed: 0.006 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.getMessageID()" because "instance" is null
+	at MessageTest.testGetMessageID(MessageTest.java:142)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testGetMessageNumber -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.getMessageNumber()" because "instance" is null
+	at MessageTest.testGetMessageNumber(MessageTest.java:190)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testGetMessage -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.getMessage()" because "instance" is null
+	at MessageTest.testGetMessage(MessageTest.java:166)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testCheckMessageLength -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.checkMessageLength()" because "instance" is null
+	at MessageTest.testCheckMessageLength(MessageTest.java:83)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testPrintMessages -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.printMessages()" because "instance" is null
+	at MessageTest.testPrintMessages(MessageTest.java:108)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testGetMessageHash -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.getMessageHash()" because "instance" is null
+	at MessageTest.testGetMessageHash(MessageTest.java:178)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testGetRecipient -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.getRecipient()" because "instance" is null
+	at MessageTest.testGetRecipient(MessageTest.java:154)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testCreateMessageHash -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.createMessageHash()" because "instance" is null
+	at MessageTest.testCreateMessageHash(MessageTest.java:71)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+MessageTest.testSentMessage -- Time elapsed: 0.003 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "com.mycompany.mainclass.Message.sentMessage(int)" because "instance" is null
+	at MessageTest.testSentMessage(MessageTest.java:96)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
